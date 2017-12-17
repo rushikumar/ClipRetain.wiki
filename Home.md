@@ -47,3 +47,6 @@ Welcome to the ClipRetain wiki!
 26. Double click a row in the list and open another window to view full content of the row
 27. Upon loading the app, display detailed stats on the right side of "Currently in Clipboard"
 28. Add `Move Up` and `Move Down` to the history list view
+
+## Current/Future References & Bookmarks
+- [WindowsIdentity Class](https://docs.microsoft.com/en-us/dotnet/api/system.security.principal.windowsidentity?view=netframework-4.7.1)
