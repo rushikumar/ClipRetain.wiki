@@ -12,8 +12,10 @@ Welcome to the ClipRetain wiki!
 
 ~~2. Add notifications functionality so that we can notify users on certain events (copy/remove/etc.)~~
 
-3. Removal of multiple items from the ClipRetain history list
-4. Monitor clipboard; on new copied item, add to ClipRetain history
+~~3. Removal of multiple items from the ClipRetain history list~~
+
+~~4. Monitor clipboard; on new copied item, add to ClipRetain history~~
+
 5. Export to popular places such as DropBox etc.
 6. Allow the setting of `max` records (5, 10, 15, 25, 50, 75, 100, unlimited)
 7. Saving of ClipRetain history
@@ -30,7 +32,7 @@ Welcome to the ClipRetain wiki!
     - will copy the item from the history list and (either add to the end of history list? or replace the item, with what's in the clipboard, in history list?... hmmmm... think think!)
 16. Splash screen? (or is that too much... hmmmm... think think think!)
 17. When you double click one of the items, it opens a window showing full contents
-18. Add three columns to the history list view:
+18. Add four columns to the history list view:
     - `#`
     - `Content`
     - `Size` (bytes / kb / etc.)
@@ -42,7 +44,9 @@ Welcome to the ClipRetain wiki!
 21. Option to allow user to Import ClipRetain History List (e.g. from DropBox / Flash Drive etc.)
 22. Combine the imported ClipRetain History List with existing ClipRetain History List (the imported list will be appended to the existing list for the user who invokes the import action)
 23. Password protect on export and require password for password protected imports (duh!)
-24. Open the main window on bottom right (right above the task bar --- a la Jing)
+
+~~24. Open the main window on bottom right (right above the task bar --- a la Jing)~~
+
 25. Add __F__ ile menu and/or a toolbar menu
 26. Double click a row in the list and open another window to view full content of the row
 27. Upon loading the app, display detailed stats on the right side of "Currently in Clipboard"
